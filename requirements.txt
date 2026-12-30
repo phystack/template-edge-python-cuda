@@ -1,2 +1,2 @@
 # PhyStack edge app dependencies
-phystack-hub-client>=6.18.2
+phystack-hub-client>=6.24.2
