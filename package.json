@@ -12,7 +12,7 @@
   "devDependencies": {
     "@phystack/ts-schema": "^4.4.74",
     "typescript": "~5.9.3",
-    "@types/node": "^24.6.0"
+    "@types/node": "^26.6.12"
   },
   "scripts": {
     "predev": "bun scripts/init-settings.js",
