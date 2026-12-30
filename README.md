@@ -1,5 +1,8 @@
 # template-edge-python-cuda
 
+[![CI](https://github.com/phystack/template-edge-python-cuda/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/phystack/template-edge-python-cuda/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Starter template for PhyStack **EDGE** apps that need **GPU / CUDA** — Python
 apps on the shared [`phystack/cuda-base`](https://github.com/phystack/cuda-base)
 image, running on PhyOS devices. Scaffolded by the PhyStack CLI
