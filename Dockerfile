@@ -6,7 +6,7 @@
 #            Ubuntu 22.04, Python 3.10 — cuDNN/TensorRT NOT bundled;
 #            add them from the NVIDIA Jetson apt repos if needed)
 # Pin the tag and bump deliberately; see https://github.com/phystack/cuda-base
-FROM phystack/cuda-base:v1.1.0
+FROM phystack/cuda-base:v1.1.2
 
 WORKDIR /app/
 
